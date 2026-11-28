@@ -1,47 +1,45 @@
 class Solution {
     public int maximumSaleItems(int[][] items, int budget) {
         int n = items.length;
-        int cheapestItem = Integer.MAX_VALUE;
-
-        int[] frq = new int[n + 1];
-
-        for(int[] item : items) {
-            frq[item[0]]++;
-            cheapestItem = Math.min(cheapestItem, item[1]);
+        int[] freq = new int[n+1];
+        int minCost = Integer.MAX_VALUE;
+        for(int[] item : items){
+            freq[item[0]]++;
+            minCost = Math.min(minCost , item[1]);
         }
+        
+        int[] freeCount = new int[n+1];
 
-        int[] fSum = new int[n + 1];
+        for(int i =1;i<n;i++){
+            if(freq[i] == 0) continue;
 
-        for(int i = 1; i <= n; i++) {
-            for(int j = i; j <= n; j += i) {
-                fSum[i] += frq[j];
+            int count =0;
+
+            for(int j =i ;j<=n;j+=i){
+                count += freq[j];
             }
+
+            freeCount[i] = count-1;
         }
+     Arrays.sort(items,(a,b)->a[1]-b[1]);
+    int ans = 0;
+     int remain = budget;
+        for(int[] item : items){
+            int factor = item[0];
+            int price = item[1];
+            
+            if(price > 2 * minCost) continue;
 
-        List<int[]> units = new ArrayList<>();
+            int capacity = freeCount[factor];
 
-        for(int[] item : items) {
-            int count = fSum[item[0]] - 1;
-            if(count > 0 && item[1] < 2 * cheapestItem) {
-                units.add(new int[]{item[1], count});
-            }
+            int buy = Math.min(capacity , remain/price);
+
+            ans += 2 * buy;
+
+            remain -= buy * price;
         }
+        ans += remain/minCost;
+        return ans;
 
-        units.sort((a, b) -> Integer.compare(a[0], b[0]));
-        int res = 0;
-
-        for(int[] unit : units) {
-
-            int price = unit[0];
-            int fCount = unit[1];
-
-            int k = Math.min(fCount, budget / price);
-
-            budget -= k * price;
-            res += 2 * k;
-        }
-
-        res += budget / cheapestItem;
-        return res;
     }
 }
