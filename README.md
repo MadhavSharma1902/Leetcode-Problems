@@ -205,6 +205,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -398,6 +399,7 @@
 | [1096-brace-expansion-ii](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -431,6 +433,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
