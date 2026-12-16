@@ -57,6 +57,7 @@
 | [1872-stone-game-viii](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1872-stone-game-viii/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2029-stone-game-ix/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -169,6 +170,7 @@
 | [1254-number-of-closed-islands](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1260-shift-2d-grid/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -288,6 +290,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -303,6 +306,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/MadhavSharma1902/Leetcode-Problems/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
