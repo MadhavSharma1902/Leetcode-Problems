@@ -1,34 +1,29 @@
 class Solution {
+    int m, n, maxR, maxC;
+
+    void dfs(int[][] land, int r, int c) {
+        if (r < 0 || c < 0 || r >= m || c >= n || land[r][c] != 1) return;
+        land[r][c] = 2;
+        maxR = Math.max(maxR, r);
+        maxC = Math.max(maxC, c);
+        dfs(land, r + 1, c);
+        dfs(land, r - 1, c);
+        dfs(land, r, c + 1);
+        dfs(land, r, c - 1);
+    }
+
     public int[][] findFarmland(int[][] land) {
+        m = land.length;
+        n = land[0].length;
         List<int[]> ans = new ArrayList<>();
-        int n = land.length;
-        int m = land[0].length;
 
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
                 if (land[i][j] == 1) {
-                    int x = i;
-                    int y = j;
-                    int x1 = x;
-                    int y1 = y;
-
-                    while (y1 < m && land[x][y1] == 1) {
-                        y1++;
-                    }
-
-                    while (x1 < n && land[x1][y] == 1) {
-                        x1++;
-                    }
-
-                    ans.add(new int[] {
-                        x, y, x1 - 1, y1 - 1
-                    });
-
-                    for (int a = x; a < x1; a++) {
-                        for (int b = y; b < y1; b++) {
-                            land[a][b] = 0;
-                        }
-                    }
+                    maxR = i;
+                    maxC = j;
+                    dfs(land, i, j);
+                    ans.add(new int[]{i, j, maxR, maxC});
                 }
             }
         }
